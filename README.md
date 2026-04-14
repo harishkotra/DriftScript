@@ -2,6 +2,11 @@
 
 DriftScript is an AI Telephone Game web app where a starting prompt is passed through a chain of personality-driven rewriting agents. Each step mutates tone while trying to preserve core meaning, and the app visualizes how far the final result drifts from the original.
 
+![driftscript-v2](https://github.com/user-attachments/assets/b0433b5b-b092-46f7-adab-b0a818869ec1)
+
+<img width="1562" height="3008" alt="demo-screenshot-1" src="https://github.com/user-attachments/assets/b2378765-c528-4bf1-94ba-fd546962ff01" />
+<img width="1562" height="994" alt="demo-screenshot-2" src="https://github.com/user-attachments/assets/7e468c92-80c4-4f37-b183-c27997d0a341" />
+
 ## Why This Exists
 
 Most AI apps optimize for correctness. DriftScript optimizes for fun, unpredictability, and shareability.
